@@ -91,7 +91,7 @@ Bot: Goodbye! Have a nice day.
 
 ## Author
 
-Anamika Vijayan
+Anamika Vijayan.P
 
 ## Internship
 
